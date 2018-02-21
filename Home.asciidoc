@@ -1,0 +1,26 @@
+Welcome to the Expertrec-blogs wiki!
+
+* https://blog.expertrec.com/google-site-search-discontinued-what-to-do/[Google site search discontinued]
+
+* https://blog.expertrec.com/google-site-search-pricing/[Google site search pricing]
+
+* https://blog.expertrec.com/site-search-pricing-google-cse-replacement/[Site search pricing cse replacement]
+* https://blog.expertrec.com/google-site-search-replacement/[Google site search ]
+* https://blog.expertrec.com/add-google-custom-search-cse-website/[Add Google custom search]
+* https://blog.expertrec.com/add-search-to-website/[Add search to website]
+* https://blog.expertrec.com/moving-google-site-search-gss-expertrec-steps/[Moving google site search GSS expertrec steps]
+* https://blog.expertrec.com/add-google-analytics-magento-store-ecommerce-tracking/[Add google analytics magento store]
+* https://blog.expertrec.com/track-magento-search-queries-using-google-analytics/[Track magento search queries]
+* https://blog.expertrec.com/google-site-search-alternative/[Google site search alternative]
+* https://blog.expertrec.com/improve-magento-speed/[Improve magento speed]
+* https://blog.expertrec.com/magento-url-redirect/[Magento URL redirect]
+* https://blog.expertrec.com/merge-javascript-files-magento/[Merge java script files magento]
+* https://blog.expertrec.com/magento-search-extension/[Magento search extension]
+* https://blog.expertrec.com/magento-search-settings/[Magento search settings]
+* https://blog.expertrec.com/content-based-filtering-recommendation/[Content based filtering recommendation]
+* https://blog.expertrec.com/product-recommendation-engines-how-do-they-work/[Product recommendation engines]
+* https://blog.expertrec.com/magento-search-not-returning-results/[Magento search not returning results]
+* https://blog.expertrec.com/add-synonyms-magento/[Add synonyms magento]
+* https://blog.expertrec.com/improve-magento-search/[Improve magento search]
+* https://blog.expertrec.com/magento-search-not-working/[Magento search not working]
+* https://blog.expertrec.com/google-site-search/[Google site search]

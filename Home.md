@@ -1,2 +1,23 @@
 Welcome to the Expertrec-blogs wiki!
 https://blog.expertrec.com/google-site-search-discontinued-what-to-do/
+https://blog.expertrec.com/google-site-search-pricing/
+https://blog.expertrec.com/site-search-pricing-google-cse-replacement/
+https://blog.expertrec.com/google-site-search-replacement/
+https://blog.expertrec.com/add-google-custom-search-cse-website/
+https://blog.expertrec.com/add-search-to-website/
+https://blog.expertrec.com/moving-google-site-search-gss-expertrec-steps/
+https://blog.expertrec.com/add-google-analytics-magento-store-ecommerce-tracking/
+https://blog.expertrec.com/track-magento-search-queries-using-google-analytics/
+https://blog.expertrec.com/google-site-search-alternative/
+https://blog.expertrec.com/improve-magento-speed/
+https://blog.expertrec.com/magento-url-redirect/
+https://blog.expertrec.com/merge-javascript-files-magento/
+https://blog.expertrec.com/magento-search-extension/
+https://blog.expertrec.com/magento-search-settings/
+https://blog.expertrec.com/content-based-filtering-recommendation/
+https://blog.expertrec.com/product-recommendation-engines-how-do-they-work/
+https://blog.expertrec.com/magento-search-not-returning-results/
+https://blog.expertrec.com/add-synonyms-magento/
+https://blog.expertrec.com/improve-magento-search/
+https://blog.expertrec.com/magento-search-not-working/
+https://blog.expertrec.com/google-site-search/

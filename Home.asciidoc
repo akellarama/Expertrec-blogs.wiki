@@ -25,3 +25,6 @@ Welcome to the Expertrec-blogs wiki!
 * https://blog.expertrec.com/magento-search-not-working/[Magento search not working]
 * https://blog.expertrec.com/google-site-search/[Google site search]
 * https://blog.expertrec.com/crawling-behind-login-authenticated-pages/[Crawling behind login authenticated pages]
+* https://blog.expertrec.com/google-site-search-login/[Google site search login]
+* https://blog.expertrec.com/google-custom-search-vs-site-search/[Google custom search vs site search]
+* https://blog.expertrec.com/google-site-search-vs-expertrec/[Google site search vs Expertrec]

@@ -28,3 +28,6 @@ Welcome to the Expertrec-blogs wiki!
 * https://blog.expertrec.com/google-site-search-login/[Google site search login]
 * https://blog.expertrec.com/google-custom-search-vs-site-search/[Google custom search vs site search]
 * https://blog.expertrec.com/google-site-search-vs-expertrec/[Google site search vs Expertrec]
+* https://blog.expertrec.com/google-cse/[Google CSE]
+* https://blog.expertrec.com/how-to-add-google-search-to-website/[How to add Google search to website]
+* https://blog.expertrec.com/google-site-search-api/[Google site search API]

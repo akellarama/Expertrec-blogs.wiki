@@ -31,3 +31,7 @@ Welcome to the Expertrec-blogs wiki!
 * https://blog.expertrec.com/google-cse/[Google CSE]
 * https://blog.expertrec.com/how-to-add-google-search-to-website/[How to add Google search to website]
 * https://blog.expertrec.com/google-site-search-api/[Google site search API]
+* https://blog.expertrec.com/google-search-bar-for-website/[Google search bar for website]
+* https://blog.expertrec.com/expertrec-custom-search-api/[Expertrec custom search API]
+* https://blog.expertrec.com/bing-custom-search/[Bing custom search]
+* https://blog.expertrec.com/wordpress-custom-search/[Wordpress custom search]

@@ -38,3 +38,6 @@ Welcome to the Expertrec-blogs wiki!
 * https://blog.expertrec.com/microsoft-azure-recommendations-api-discontinued/[Microsoft azure recommendations API discontinued]
 * https://blog.expertrec.com/how-to-improve-wordpress-search/[How to improve wordpress search]
 * https://blog.expertrec.com/add-voice-search-to-wordpress-site/[Add voice search to wordpress site]
+* https://blog.expertrec.com/in-google-custom-search-gcs-how-do-i-remove-advertisements/[In Google custom search gcs how do I remove ads]
+* https://blog.expertrec.com/must-have-wordpress-plugins/[Must have wordpress plugins]
+* https://blog.expertrec.com/wordpress-search-not-working-how-to-fix/[Wordpress search not working how to fix]

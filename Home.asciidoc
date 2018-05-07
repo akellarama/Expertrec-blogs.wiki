@@ -41,3 +41,7 @@ Welcome to the Expertrec-blogs wiki!
 * https://blog.expertrec.com/in-google-custom-search-gcs-how-do-i-remove-advertisements/[In Google custom search gcs how do I remove ads]
 * https://blog.expertrec.com/must-have-wordpress-plugins/[Must have wordpress plugins]
 * https://blog.expertrec.com/wordpress-search-not-working-how-to-fix/[Wordpress search not working how to fix]
+* https://blog.expertrec.com/wordpress-login/[Wordpress login]
+* https://blog.expertrec.com/wordpress-login-not-working/[Wordpress login not working]
+* https://blog.expertrec.com/is-wordpress-free-or-is-there-a-catch/[Is wordpress free or is there a catch?]
+* https://blog.expertrec.com/wordpress-search-form/[Wordpress search form]

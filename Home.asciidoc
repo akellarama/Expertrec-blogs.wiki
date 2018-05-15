@@ -49,5 +49,5 @@ Welcome to the Expertrec-blogs wiki!
 * https://blog.expertrec.com/track-wordpress-search-queries-google-analytics/[Track wordpress search queries google analytics]
 * https://blog.expertrec.com/how-to-add-google-analytics-to-wordpress/[How to add google analytics to wordpress]
 * https://blog.expertrec.com/how-to-add-google-tag-manager-to-wordpress-9-easy-steps/[How to add google tag manager to wordpress 9 easy steps]
-* https://blog.expertrec.com/social-login-wordpress/[social login wordpress]
+* https://blog.expertrec.com/social-login-wordpress/[Social login wordpress]
 * https://blog.expertrec.com/wordpress-recommendation-engine/[Wordpress recommendation engine]

@@ -53,3 +53,5 @@
 . https://blog.expertrec.com/wordpress-google-authenticator/[Wordpress Google Authenticator]
 . https://blog.expertrec.com/wordpress-google-search-console/[Wordpress Google Search Console]
 . https://blog.expertrec.com/wordpress-image-optimizer-free/[Wordpress Image Optimizer Free]
+. https://blog.expertrec.com/how-to-deal-with-stress/[How To Deal With Stress]
+. https://blog.expertrec.com/backup-wordpress-github/[Backup Wordpress Github]
